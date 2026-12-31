@@ -11,9 +11,9 @@ I'm passionate about technology and building practical solutions. I enjoy explor
 - Exploring innovative software solutions
 
 ### 🛠️ Tools & Technologies
-- Programming: [Your languages]
-- Development: [Your frameworks]
-- Tools: [Your development tools]
+- Programming: Python, Java, C
+- Development: Streamlit
+- Tools: VS Code
 - Other: Git & GitHub
 
 ### 📫 Connect With Me
